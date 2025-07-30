@@ -12,16 +12,32 @@
     />
     <link rel="stylesheet" href="./css/output.css" />
   </head>
-  <body class="font-[Quicksand]">
+  <body
+    class="font-[Quicksand] bg-white text-black dark:bg-black dark:text-white"
+  >
     <header
       class="z-50 fixed top-0 w-full h-[84px] flex justify-around items-center px-[140px] backdrop-blur-2xl"
     >
+      <button
+        id="theme-toggle"
+        class="mt-4 px-4 py-2 bg-gray-200 dark:bg-gray-700 text-black dark:text-white rounded"
+      >
+        Toggle Dark Mode
+      </button>
+
       <div class="w-[1300px] h-full flex justify-around items-center">
         <img
-          class="w-[158px] h-[36px]"
+          class="w-[158px] h-[36px] dark:hidden"
           src="assets/header/Logo.png"
           alt="Company Logo"
         />
+
+        <img
+          class="w-[158px] h-[36px] hidden dark:flex"
+          src="assets/header/Logo dark mode.png"
+          alt="Company Logo"
+        />
+
         <nav>
           <ul
             class="w-[499px] h-[36px] flex justify-around align-middle leading-[36px]"
@@ -44,8 +60,14 @@
     <!-- Introduction Section -->
     <section>
       <img
-        class="w-[747px] h-[747px] ml-auto"
+        class="w-[747px] h-[747px] ml-auto dark:hidden"
         src="assets/next-to-header/Image Hero.png"
+        alt="App-Picture"
+      />
+
+      <img
+        class="w-[747px] h-[747px] ml-auto hidden dark:flex"
+        src="assets/next-to-header/dark version.png"
         alt="App-Picture"
       />
 
@@ -75,8 +97,14 @@
         Trusted by Global Innovators & Leading Brands
       </h2>
       <img
-        class="w-fit max-h-fit"
+        class="w-fit max-h-fit dark:hidden"
         src="/src/assets/inside-big-container/Brands/Container.png"
+        alt=""
+      />
+
+      <img
+        class="w-fit max-h-fit hidden dark:flex"
+        src="/src/assets/inside-big-container/Brands/dark version brand.png"
         alt=""
       />
     </section>
@@ -97,7 +125,7 @@
 
       <div class="max-w-[1160px] h-[275px] grid grid-cols-4 gap-[20px]">
         <div
-          class="max-w-[275px] max-h-[275px] flex flex-wrap items-center justify-center bg-[#FAFAFA] rounded-full border-[#DEDCDC] border p-[16px]"
+          class="max-w-[275px] max-h-[275px] flex flex-wrap items-center justify-center bg-[#FAFAFA] rounded-full border-[#DEDCDC] border p-[16px] dark:bg-[#0A0D12] dark:border-[#181D27]"
         >
           <div>
             <h3
@@ -106,14 +134,14 @@
               50+
             </h3>
             <p
-              class="w-full text-[20px] leading-[20px] font-[600] text-center text-[#0A0D12] align-middle"
+              class="w-full text-[20px] leading-[20px] font-[600] text-center text-[#0A0D12] align-middle dark:text-white"
             >
               Projects Delivered
             </p>
           </div>
         </div>
         <div
-          class="max-w-[275px] max-h-[275px] flex flex-wrap items-center justify-center bg-[#FAFAFA] rounded-full border-[#DEDCDC] border p-[16px]"
+          class="max-w-[275px] max-h-[275px] flex flex-wrap items-center justify-center bg-[#FAFAFA] rounded-full border-[#DEDCDC] border p-[16px] dark:bg-[#0A0D12] dark:border-[#181D27]"
         >
           <div>
             <h3
@@ -122,14 +150,14 @@
               5+
             </h3>
             <p
-              class="w-full text-[20px] leading-[20px] font-[600] text-center text-[#0A0D12] align-middle"
+              class="w-full text-[20px] leading-[20px] font-[600] text-center text-[#0A0D12] align-middle dark:text-white"
             >
               Years of Experience
             </p>
           </div>
         </div>
         <div
-          class="max-w-[275px] max-h-[275px] flex flex-wrap items-center justify-center bg-[#FAFAFA] rounded-full border-[#DEDCDC] border p-[16px]"
+          class="max-w-[275px] max-h-[275px] flex flex-wrap items-center justify-center bg-[#FAFAFA] rounded-full border-[#DEDCDC] border p-[16px] dark:bg-[#0A0D12] dark:border-[#181D27]"
         >
           <div>
             <h3
@@ -138,14 +166,14 @@
               10+
             </h3>
             <p
-              class="w-full text-[20px] leading-[20px] font-[600] text-center text-[#0A0D12] align-middle"
+              class="w-full text-[20px] leading-[20px] font-[600] text-center text-[#0A0D12] align-middle dark:text-white"
             >
               Industry Awards Won
             </p>
           </div>
         </div>
         <div
-          class="max-w-[275px] max-h-[275px] flex flex-wrap items-center justify-center bg-[#FAFAFA] rounded-full border-[#DEDCDC] border p-[16px]"
+          class="max-w-[275px] max-h-[275px] flex flex-wrap items-center justify-center bg-[#FAFAFA] rounded-full border-[#DEDCDC] border p-[16px] dark:bg-[#0A0D12] dark:border-[#181D27]"
         >
           <div>
             <h3
@@ -154,7 +182,7 @@
               100%
             </h3>
             <p
-              class="w-full text-[20px] leading-[20px] font-[600] text-center text-[#0A0D12] align-middle"
+              class="w-full text-[20px] leading-[20px] font-[600] text-center text-[#0A0D12] align-middle dark:text-white"
             >
               Clients Satisfaction Rate
             </p>
@@ -192,7 +220,7 @@
             1
           </div>
           <div
-            class="w-[532px] h-[116px] flex items-center bg-[#FAFAFA] border border-[#DEDCDC] p-[24px] rounded-[16px] justify-between"
+            class="w-[532px] h-[116px] flex items-center bg-[#FAFAFA] border border-[#DEDCDC] p-[24px] rounded-[16px] justify-between dark:bg-[#0A0D12] dark:border-[#181D27]"
           >
             <div class=" ">
               <h3 class="text-[20px] leading-8 font-bold w-">
@@ -218,7 +246,7 @@
             2
           </div>
           <div
-            class="ml-auto w-[532px] h-[116px] flex items-center bg-[#FAFAFA] border border-[#DEDCDC] p-[24px] rounded-[16px] justify-between"
+            class="ml-auto w-[532px] h-[116px] flex items-center bg-[#FAFAFA] border border-[#DEDCDC] p-[24px] rounded-[16px] justify-between dark:bg-[#0A0D12] dark:border-[#181D27]"
           >
             <div class=" ">
               <h3 class="text-[20px] leading-8 font-bold w-">
@@ -244,7 +272,7 @@
             3
           </div>
           <div
-            class="w-[532px] h-[116px] flex items-center bg-[#FAFAFA] border border-[#DEDCDC] p-[24px] rounded-[16px] justify-between"
+            class="w-[532px] h-[116px] flex items-center bg-[#FAFAFA] border border-[#DEDCDC] p-[24px] rounded-[16px] justify-between dark:bg-[#0A0D12] dark:border-[#181D27]"
           >
             <div class=" ">
               <h3 class="text-[20px] leading-8 font-bold w-">
@@ -270,7 +298,7 @@
             4
           </div>
           <div
-            class="ml-auto w-[532px] h-[116px] flex items-center bg-[#FAFAFA] border border-[#DEDCDC] p-[24px] rounded-[16px] justify-between"
+            class="ml-auto w-[532px] h-[116px] flex items-center bg-[#FAFAFA] border border-[#DEDCDC] p-[24px] rounded-[16px] justify-between dark:bg-[#0A0D12] dark:border-[#181D27]"
           >
             <div class=" ">
               <h3 class="text-[20px] leading-8 font-bold w-">
@@ -296,7 +324,7 @@
             5
           </div>
           <div
-            class="w-[532px] h-[116px] flex items-center bg-[#FAFAFA] border border-[#DEDCDC] p-[24px] rounded-[16px] justify-between"
+            class="w-[532px] h-[116px] flex items-center bg-[#FAFAFA] border border-[#DEDCDC] p-[24px] rounded-[16px] justify-between dark:bg-[#0A0D12] dark:border-[#181D27]"
           >
             <div class=" ">
               <h3 class="text-[20px] leading-8 font-bold w-">
@@ -322,7 +350,7 @@
             6
           </div>
           <div
-            class="ml-auto w-[532px] h-[116px] flex items-center bg-[#FAFAFA] border border-[#DEDCDC] p-[24px] rounded-[16px] justify-between"
+            class="ml-auto w-[532px] h-[116px] flex items-center bg-[#FAFAFA] border border-[#DEDCDC] p-[24px] rounded-[16px] justify-between dark:bg-[#0A0D12] dark:border-[#181D27]"
           >
             <div class=" ">
               <h3 class="text-[20px] leading-8 font-bold w-">
@@ -358,7 +386,7 @@
 
       <div class="w-auto h-[626px] grid grid-cols-3 gap-5">
         <div
-          class="w-[372px] h-[182px] bg-[#FAFAFA] rounded-2xl border border-[#DEDCDC]"
+          class="w-[372px] h-[182px] bg-[#FAFAFA] rounded-2xl border border-[#DEDCDC] dark:bg-[#0A0D12] dark:border-[#181D27]"
         >
           <img
             class="mt-[-30px]"
@@ -374,7 +402,7 @@
         </div>
 
         <div
-          class="w-[372px] h-[182px] bg-[#FAFAFA] rounded-2xl border border-[#DEDCDC]"
+          class="w-[372px] h-[182px] bg-[#FAFAFA] rounded-2xl border border-[#DEDCDC] dark:bg-[#0A0D12] dark:border-[#181D27]"
         >
           <img
             class="mt-[-30px]"
@@ -390,7 +418,7 @@
         </div>
 
         <div
-          class="w-[372px] h-[182px] bg-[#FAFAFA] rounded-2xl border border-[#DEDCDC]"
+          class="w-[372px] h-[182px] bg-[#FAFAFA] rounded-2xl border border-[#DEDCDC] dark:bg-[#0A0D12] dark:border-[#181D27]"
         >
           <img
             class="mt-[-30px]"
@@ -406,7 +434,7 @@
         </div>
 
         <div
-          class="w-[372px] h-[182px] bg-[#FAFAFA] rounded-2xl border border-[#DEDCDC]"
+          class="w-[372px] h-[182px] bg-[#FAFAFA] rounded-2xl border border-[#DEDCDC] dark:bg-[#0A0D12] dark:border-[#181D27]"
         >
           <img
             class="mt-[-30px]"
@@ -422,7 +450,7 @@
         </div>
 
         <div
-          class="w-[372px] h-[182px] bg-[#FAFAFA] rounded-2xl border border-[#DEDCDC]"
+          class="w-[372px] h-[182px] bg-[#FAFAFA] rounded-2xl border border-[#DEDCDC] dark:bg-[#0A0D12] dark:border-[#181D27]"
         >
           <img
             class="mt-[-30px]"
@@ -438,7 +466,7 @@
         </div>
 
         <div
-          class="w-[372px] h-[182px] bg-[#FAFAFA] rounded-2xl border border-[#DEDCDC]"
+          class="w-[372px] h-[182px] bg-[#FAFAFA] rounded-2xl border border-[#DEDCDC] dark:bg-[#0A0D12] dark:border-[#181D27]"
         >
           <img
             class="mt-[-30px]"
@@ -454,7 +482,7 @@
         </div>
 
         <div
-          class="w-[372px] h-[182px] bg-[#FAFAFA] rounded-2xl border border-[#DEDCDC]"
+          class="w-[372px] h-[182px] bg-[#FAFAFA] rounded-2xl border border-[#DEDCDC] dark:bg-[#0A0D12] dark:border-[#181D27]"
         >
           <img
             class="mt-[-30px]"
@@ -470,7 +498,7 @@
         </div>
 
         <div
-          class="w-[372px] h-[182px] bg-[#FAFAFA] rounded-2xl border border-[#DEDCDC]"
+          class="w-[372px] h-[182px] bg-[#FAFAFA] rounded-2xl border border-[#DEDCDC] dark:bg-[#0A0D12] dark:border-[#181D27]"
         >
           <img
             class="mt-[-30px]"
@@ -486,7 +514,7 @@
         </div>
 
         <div
-          class="w-[372px] h-[182px] bg-[#FAFAFA] rounded-2xl border border-[#DEDCDC]"
+          class="w-[372px] h-[182px] bg-[#FAFAFA] rounded-2xl border border-[#DEDCDC] dark:bg-[#0A0D12] dark:border-[#181D27]"
         >
           <img
             class="mt-[-30px]"
@@ -561,7 +589,7 @@
       </div>
 
       <div class="grid grid-cols-3 max-w-[1160px] ml-auto mr-auto gap-5">
-        <div class="w-[373px] h-[449px] bg-white flex flex-col justify-between">
+        <div class="w-[373px] h-[449px] flex flex-col justify-between">
           <img
             class="basis-[373px] rounded-[16px]"
             src="/src/assets/inside-big-container/from vision/image 214.png"
@@ -571,12 +599,14 @@
             <h3 class="text-[16px] font-[500] text-[#FF623E] leading-[30px]">
               Landing Page
             </h3>
-            <p class="text-[20px] font-bold text-[#0A0D12] leading-[34px]">
+            <p
+              class="text-[20px] font-bold text-[#0A0D12] leading-[34px] dark:text-white"
+            >
               Portofolio 1
             </p>
           </div>
         </div>
-        <div class="w-[373px] h-[449px] bg-white flex flex-col justify-between">
+        <div class="w-[373px] h-[449px] flex flex-col justify-between">
           <img
             class="basis-[373px] rounded-[16px]"
             src="/src/assets/inside-big-container/from vision/image 214 (1).png"
@@ -586,12 +616,14 @@
             <h3 class="text-[16px] font-[500] text-[#FF623E] leading-[30px]">
               Landing Page
             </h3>
-            <p class="text-[20px] font-bold text-[#0A0D12] leading-[34px]">
+            <p
+              class="text-[20px] font-bold text-[#0A0D12] leading-[34px] dark:text-white"
+            >
               Portofolio 2
             </p>
           </div>
         </div>
-        <div class="w-[373px] h-[449px] bg-white flex flex-col justify-between">
+        <div class="w-[373px] h-[449px] flex flex-col justify-between">
           <img
             class="basis-[373px] rounded-[16px]"
             src="/src/assets/inside-big-container/from vision/image 214 (2).png"
@@ -601,7 +633,9 @@
             <h3 class="text-[16px] font-[500] text-[#FF623E] leading-[30px]">
               Landing Page
             </h3>
-            <p class="text-[20px] font-bold text-[#0A0D12] leading-[34px]">
+            <p
+              class="text-[20px] font-bold text-[#0A0D12] leading-[34px] dark:text-white"
+            >
               Portofolio 3
             </p>
           </div>
@@ -625,133 +659,152 @@
         class="w-[1438px] h-[389px] flex justify-center items-center overflow-hidden"
       >
         <img
-          class="absolute z-40 w-[1440px]"
+          class="absolute z-40 w-[1444px] dark:hidden"
           src="/src/assets/inside-big-container/what partners say/Frame 1618873800.png"
+          alt=""
+        />
+
+        <img
+          class="absolute z-40 w-[1444px] hidden dark:flex"
+          src="/src/assets/inside-big-container/what partners say/dark frame.png"
           alt=""
         />
 
         <!-- buat grid di dalam div bawah ini -->
         <div class="grid grid-cols-[594px_594px_594px] gap-5">
           <div
-            class="relative bg-[#FAFAFA] rounded-[16px] w-[594px] h-[292px] flex flex-col justify-center items-center gap-3"
+            class="relative w-[595px] h-[293px] bg-gradient-to-br from-[#FF6C37] to-[#DEDCDC] rounded-2xl"
           >
-            <img
-              class="w-[80px] h-[80px] absolute top-[-40px] left-[50px]"
-              src="/src/assets/inside-big-container/what partners say/tdesign_quote-filled.png"
-              alt=""
-            />
-            <img
-              class="w-[136px] ml-auto mr-auto"
-              src="/src/assets/inside-big-container/what partners say/Rating.png"
-              alt="5 stars rating"
-            />
-            <div class="w-[546px]">
-              <h3
-                class="text-[18px] font-[600] text-[#0A0D12] leading-8 text-center"
-              >
-                “Working with this team was a game-changer for our project. They
-                understood our vision and turned it into reality efficiently and
-                effectively.”
-              </h3>
-            </div>
-            <div>
-              <h3
-                class="text-[18px] font-[600] text-[#0A0D12] leading-8 text-center"
-              >
-                John Lee
-              </h3>
-              <p
-                class="text-[18px] font-[600] text-[#FF623E] leading-8 text-center"
-              >
-                Creative Director at Innovate Corp
-              </p>
+            <div
+              class="relative bg-[#FAFAFA] rounded-[16px] w-[594px] h-[292px] flex flex-col justify-center items-center gap-3 mt-[1px] ml-[1px] dark:bg-[#0A0D12]"
+            >
               <img
-                class="absolute left-[50%] -translate-x-1/2 bottom-[-40px]"
-                src="/src/assets/inside-big-container/what partners say/Ellipse 1 (1).png"
+                class="w-[80px] h-[80px] absolute top-[-40px] left-[50px]"
+                src="/src/assets/inside-big-container/what partners say/tdesign_quote-filled.png"
                 alt=""
               />
+              <img
+                class="w-[136px] ml-auto mr-auto"
+                src="/src/assets/inside-big-container/what partners say/Rating.png"
+                alt="5 stars rating"
+              />
+              <div class="w-[546px]">
+                <h3
+                  class="text-[18px] font-[600] text-[#0A0D12] leading-8 text-center dark:text-white"
+                >
+                  “Working with this team was a game-changer for our project.
+                  They understood our vision and turned it into reality
+                  efficiently and effectively.”
+                </h3>
+              </div>
+              <div>
+                <h3
+                  class="text-[18px] font-[600] text-[#0A0D12] leading-8 text-center"
+                >
+                  John Lee
+                </h3>
+                <p
+                  class="text-[18px] font-[600] text-[#FF623E] leading-8 text-center"
+                >
+                  Creative Director at Innovate Corp
+                </p>
+                <img
+                  class="absolute left-[50%] -translate-x-1/2 bottom-[-40px]"
+                  src="/src/assets/inside-big-container/what partners say/Ellipse 1 (1).png"
+                  alt=""
+                />
+              </div>
+            </div>
+          </div>
+
+          <!-- tes buat border gradient -->
+          <div
+            class="relative w-[595px] h-[293px] bg-gradient-to-br from-[#FF6C37] to-[#DEDCDC] rounded-2xl"
+          >
+            <div
+              class="relative bg-[#FAFAFA] rounded-[16px] w-[594px] h-[292px] flex flex-col justify-center items-center gap-3 mt-[1px] ml-[1px] dark:bg-[#0A0D12]"
+            >
+              <img
+                class="w-[80px] h-[80px] absolute top-[-40px] left-[50px]"
+                src="/src/assets/inside-big-container/what partners say/tdesign_quote-filled.png"
+                alt=""
+              />
+              <img
+                class="w-[136px] ml-auto mr-auto"
+                src="/src/assets/inside-big-container/what partners say/Rating.png"
+                alt="5 stars rating"
+              />
+              <div class="w-[546px]">
+                <h3
+                  class="text-[18px] font-[600] text-[#0A0D12] leading-8 text-center dark:text-white"
+                >
+                  “The team delivered exactly what we needed — on time and with
+                  outstanding quality. Their attention to detail and
+                  communication were top-notch.”
+                </h3>
+              </div>
+              <div>
+                <h3
+                  class="text-[18px] font-[600] text-[#0A0D12] leading-8 text-center"
+                >
+                  Sarah Tan
+                </h3>
+                <p
+                  class="text-[18px] font-[600] text-[#FF623E] leading-8 text-center"
+                >
+                  Product Manager at Finovate
+                </p>
+                <img
+                  class="absolute left-[50%] -translate-x-1/2 bottom-[-40px]"
+                  src="/src/assets/inside-big-container/what partners say/Ellipse 1.png"
+                  alt=""
+                />
+              </div>
             </div>
           </div>
 
           <div
-            class="relative bg-[#FAFAFA] rounded-[16px] w-[594px] h-[292px] flex flex-col justify-center items-center gap-3"
+            class="relative w-[595px] h-[293px] bg-gradient-to-br from-[#FF6C37] to-[#DEDCDC] rounded-2xl"
           >
-            <img
-              class="w-[80px] h-[80px] absolute top-[-40px] left-[50px]"
-              src="/src/assets/inside-big-container/what partners say/tdesign_quote-filled.png"
-              alt=""
-            />
-            <img
-              class="w-[136px] ml-auto mr-auto"
-              src="/src/assets/inside-big-container/what partners say/Rating.png"
-              alt="5 stars rating"
-            />
-            <div class="w-[546px]">
-              <h3
-                class="text-[18px] font-[600] text-[#0A0D12] leading-8 text-center"
-              >
-                “The team delivered exactly what we needed — on time and with
-                outstanding quality. Their attention to detail and communication
-                were top-notch.”
-              </h3>
-            </div>
-            <div>
-              <h3
-                class="text-[18px] font-[600] text-[#0A0D12] leading-8 text-center"
-              >
-                Sarah Tan
-              </h3>
-              <p
-                class="text-[18px] font-[600] text-[#FF623E] leading-8 text-center"
-              >
-                Product Manager at Finovate
-              </p>
+            <div
+              class="relative bg-[#FAFAFA] rounded-[16px] w-[594px] h-[292px] flex flex-col justify-center items-center gap-3 mt-[1px] ml-[1px] dark:bg-[#0A0D12]"
+            >
               <img
-                class="absolute left-[50%] -translate-x-1/2 bottom-[-40px]"
-                src="/src/assets/inside-big-container/what partners say/Ellipse 1.png"
+                class="w-[80px] h-[80px] absolute top-[-40px] left-[50px]"
+                src="/src/assets/inside-big-container/what partners say/tdesign_quote-filled.png"
                 alt=""
               />
-            </div>
-          </div>
-
-          <div
-            class="relative bg-[#FAFAFA] rounded-[16px] w-[594px] h-[292px] flex flex-col justify-center items-center gap-3"
-          >
-            <img
-              class="w-[80px] h-[80px] absolute top-[-40px] left-[50px]"
-              src="/src/assets/inside-big-container/what partners say/tdesign_quote-filled.png"
-              alt=""
-            />
-            <img
-              class="w-[136px] ml-auto mr-auto"
-              src="/src/assets/inside-big-container/what partners say/Rating.png"
-              alt="5 stars rating"
-            />
-            <div class="w-[546px]">
-              <h3
-                class="text-[18px] font-[600] text-[#0A0D12] leading-8 text-center"
-              >
-                “The collaboration was seamless, and the results surpassed our
-                expectations. Their expertise transformed our ideas into a
-                successful product.”
-              </h3>
-            </div>
-            <div>
-              <h3
-                class="text-[18px] font-[600] text-[#0A0D12] leading-8 text-center"
-              >
-                Emily Chen
-              </h3>
-              <p
-                class="text-[18px] font-[600] text-[#FF623E] leading-8 text-center"
-              >
-                Marketing Head at Tech Solutions
-              </p>
               <img
-                class="absolute left-[50%] -translate-x-1/2 bottom-[-40px]"
-                src="/src/assets/inside-big-container/what partners say/Ellipse 1 (2).png"
-                alt=""
+                class="w-[136px] ml-auto mr-auto"
+                src="/src/assets/inside-big-container/what partners say/Rating.png"
+                alt="5 stars rating"
               />
+              <div class="w-[546px]">
+                <h3
+                  class="text-[18px] font-[600] text-[#0A0D12] leading-8 text-center dark:text-white"
+                >
+                  “The collaboration was seamless, and the results surpassed our
+                  expectations. Their expertise transformed our ideas into a
+                  successful product.”
+                </h3>
+              </div>
+              <div>
+                <h3
+                  class="text-[18px] font-[600] text-[#0A0D12] leading-8 text-center"
+                >
+                  Emily Chen
+                </h3>
+                <p
+                  class="text-[18px] font-[600] text-[#FF623E] leading-8 text-center"
+                >
+                  Marketing Head at Tech Solutions
+                </p>
+                <img
+                  class="absolute left-[50%] -translate-x-1/2 bottom-[-40px]"
+                  src="/src/assets/inside-big-container/what partners say/Ellipse 1 (2).png"
+                  alt=""
+                />
+              </div>
             </div>
           </div>
           <!-- batas grid -->
@@ -991,7 +1044,7 @@ Enter your message</textarea
     <!-- Last Section "Alhamdulillah hampir kelar" -->
     <footer class="min-h-[408px]">
       <div
-        class="max-w-[1160px] min-h-[328px] ml-auto mr-auto bg-[#FAFAFA] border border-[#DFDFDF] rounded-3xl p-10 gap-[60px] flex flex-col justify-between"
+        class="max-w-[1160px] min-h-[328px] ml-auto mr-auto bg-[#FAFAFA] border border-[#DFDFDF] rounded-3xl p-10 gap-[60px] flex flex-col justify-between dark:bg-[#0A0D12] dark:border-[#252B37]"
       >
         <!-- secion header -->
         <div class="max-w-[1080px] min-h-[88px] flex justify-between">
@@ -1000,8 +1053,14 @@ Enter your message</textarea
             YOUR IDEAS
           </h2>
           <img
-            class="h-[36px] w-[158px]"
+            class="h-[36px] w-[158px] dark:hidden"
             src="/src/assets/inside-big-container/discuss your idea/Logo (1).png"
+            alt=""
+          />
+
+          <img
+            class="h-[36px] w-[158px] hidden dark:flex"
+            src="/src/assets/inside-big-container/discuss your idea/Logo dark footer.png"
             alt=""
           />
         </div>
@@ -1022,7 +1081,14 @@ Enter your message</textarea
           </div>
 
           <div class="w-[208px] min-h-[40px]">
-            <div class="w-full flex justify-around">
+            <div class="w-full justify-around hidden dark:flex">
+              <img
+                src="/src/assets/inside-big-container/discuss your idea/Social Media Icons dark mode.png"
+                alt=""
+              />
+            </div>
+
+            <div class="w-full flex justify-around dark:hidden">
               <div class="">
                 <img
                   class="w-[40px] h-[40px]"
@@ -1058,3 +1124,24 @@ Enter your message</textarea
     </footer>
   </body>
 </html>
+
+<script>
+  // Cek preferensi yang tersimpan
+  if (localStorage.getItem('theme') === 'dark') {
+    document.documentElement.classList.add('dark');
+  } else if (localStorage.getItem('theme') === 'light') {
+    document.documentElement.classList.remove('dark');
+  } else if (window.matchMedia('(prefers-color-scheme: dark)').matches) {
+    document.documentElement.classList.add('dark');
+  }
+
+  // Toggle mode gelap dan simpan preferensi
+  document.getElementById('theme-toggle').addEventListener('click', () => {
+    document.documentElement.classList.toggle('dark');
+    if (document.documentElement.classList.contains('dark')) {
+      localStorage.setItem('theme', 'dark');
+    } else {
+      localStorage.setItem('theme', 'light');
+    }
+  });
+</script>
