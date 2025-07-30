@@ -14,58 +14,66 @@
   </head>
   <body class="font-[Quicksand]">
     <header
-      class="fixed top-0 w-full h-[84px] flex justify-around items-center px-[140px]"
+      class="z-50 fixed top-0 w-full h-[84px] flex justify-around items-center px-[140px] backdrop-blur-2xl"
     >
-      <img
-        class="w-[158px] h-[36px]"
-        src="assets/header/Logo.png"
-        alt="Company Logo"
-      />
-      <nav>
-        <ul
-          class="w-[499px] h-[36px] flex justify-around align-middle leading-[36px]"
-        >
-          <li><a href="#">About</a></li>
-          <li><a href="#">Service</a></li>
-          <li><a href="#">Projects</a></li>
-          <li><a href="#">Testimonials</a></li>
-          <li><a href="#">FAQ</a></li>
-        </ul>
-      </nav>
-      <button
-        class="w-[197px] max-h-[44px] bg-[#FF623E] rounded-full p-[4px] text-white inset-shadow-sm inset-shadow-white"
-      >
-        Let's Talk
-      </button>
-    </header>
 
-    <img
-      class="w-[747px] h-[747px] ml-auto"
-      src="assets/next-to-header/Image Hero.png"
-      alt="App-Picture"
-    />
+      <div class="w-[1300px] h-full flex justify-around items-center">
 
-    <div class="absolute top-[230px] left-[140px] w-[653px] h-[300px]">
-      <div class="w-[653px] h-[212px]">
-        <h1 class="leading-[56px] w-[653px] h-[136px] text-[56px] font-bold">
-          Your Tech Partner for<br /><span class="text-[#f66c37]"
-            >Smarter Growth</span
+        <img
+          class="w-[158px] h-[36px]"
+          src="assets/header/Logo.png"
+          alt="Company Logo"
+        />
+        <nav>
+          <ul
+            class="w-[499px] h-[36px] flex justify-around align-middle leading-[36px]"
           >
-        </h1>
-        <p class="w-[653px] h-[68px] leading-[20px] text-[20px] font-[600]">
-          We deliver tailored IT solutions to help you scale with speed and
-          confidence.
-        </p>
+            <li><a href="#">About</a></li>
+            <li><a href="#">Service</a></li>
+            <li><a href="#">Projects</a></li>
+            <li><a href="#">Testimonials</a></li>
+            <li><a href="#">FAQ</a></li>
+          </ul>
+        </nav>
         <button
-          class="w-[200px] h-[48px] bg-[#FF623E] rounded-full p-[8px] gap-[4px] text-white inset-shadow-sm inset-shadow-white"
+          class="w-[197px] h-[44px] bg-[#FF623E] rounded-full p-[4px] text-white inset-shadow-sm inset-shadow-white"
         >
           Let's Talk
         </button>
       </div>
-    </div>
+    </header>
+
+    <!-- Introduction Section -->
+    <section>
+
+      <img
+        class="w-[747px] h-[747px] ml-auto"
+        src="assets/next-to-header/Image Hero.png"
+        alt="App-Picture"
+      />
+  
+      <div class="absolute top-[230px] left-[140px] w-[653px] h-[300px]">
+        <div class="w-[653px] h-[212px]">
+          <h1 class="leading-[56px] w-[653px] h-[136px] text-[56px] font-bold">
+            Your Tech Partner for<br /><span class="text-[#f66c37]"
+              >Smarter Growth</span
+            >
+          </h1>
+          <p class="w-[653px] h-[68px] leading-[20px] text-[20px] font-[600]">
+            We deliver tailored IT solutions to help you scale with speed and
+            confidence.
+          </p>
+          <button
+            class="w-[200px] h-[48px] bg-[#FF623E] rounded-full p-[8px] gap-[4px] text-white inset-shadow-sm inset-shadow-white"
+          >
+            Let's Talk
+          </button>
+        </div>
+      </div>
+    </section>
 
     <!-- Brands Logo -->
-    <div class="w-full h-[236px] flex justify-center flex-wrap">
+    <section class="w-full h-[236px] flex justify-center flex-wrap">
       <h2 class="w-[1fr] text-[24px] leading-[24px] font-bold text-center">
         Trusted by Global Innovators & Leading Brands
       </h2>
@@ -74,14 +82,15 @@
         src="/src/assets/inside-big-container/Brands/Container.png"
         alt=""
       />
-    </div>
+
+    </section>
 
     <!-- End-to-End IT Solutions -->
-    <div
-      class="w-full min-h-[598px] flex flex-wrap justify-center items-center mt-[80px] mb-[80px] bg-amber-400"
+    <section
+      class="w-full min-h-[598px] flex  flex-col justify-center items-center gap-8"
     >
-      <!-- cara centering vertical disini masih belum bisa -->
-      <div class="w-full text-center h-[99px]">
+
+      <div class="w-full text-center h-[99px] items-center">
         <h2 class="text-[24px] leading-[40px] font-bold">
           End-to-End IT Solutions That Drive Results
         </h2>
@@ -90,13 +99,14 @@
           business.
         </p>
       </div>
-      <!-- cara centering vertical disini masih belum bisa, sementara aku akalain pake padding -->
-      <div class="w-[1160px] h-[275px] grid grid-cols-4 gap-[20px]">
+      
+      <div class="max-w-[1160px] h-[275px] grid grid-cols-4 gap-[20px]">
         <div
-          class="max-w-[275px] max-h-[275px] flex flex-wrap items-center justify-center bg-[#FAFAFA] rounded-full border-[#DEDCDC] border p-[16px] pt-[60px] pb-[60px]"
+          class="max-w-[275px] max-h-[275px] flex flex-wrap items-center justify-center bg-[#FAFAFA] rounded-full border-[#DEDCDC] border p-[16px]"
         >
-          <h3
-            class="w-full text-[48px] leading-[48px] font-bold text-[#FF623E] text-center align-middle"
+          <div>
+            <h3
+            class="w-full text-[48px] leading-[48px] font-bold text-[#FF623E] text-center align-middle mb-6"
           >
             50+
           </h3>
@@ -105,52 +115,409 @@
           >
             Projects Delivered
           </p>
+          </div>
         </div>
         <div
-          class="max-w-[275px] max-h-[275px] flex flex-wrap items-center justify-center bg-[#FAFAFA] rounded-full border-[#DEDCDC] border p-[16px] pt-[60px] pb-[60px]"
+          class="max-w-[275px] max-h-[275px] flex flex-wrap items-center justify-center bg-[#FAFAFA] rounded-full border-[#DEDCDC] border p-[16px]"
         >
-          <h3
-            class="w-full text-[48px] leading-[48px] font-bold text-[#FF623E] text-center align-middle"
+          <div>
+            <h3
+            class="w-full text-[48px] leading-[48px] font-bold text-[#FF623E] text-center align-middle mb-6"
           >
-            50+
+            5+
           </h3>
           <p
             class="w-full text-[20px] leading-[20px] font-[600] text-center text-[#0A0D12] align-middle"
           >
-            Projects Delivered
+            Years of Experience
           </p>
+          </div>
         </div>
         <div
-          class="max-w-[275px] max-h-[275px] flex flex-wrap items-center justify-center bg-[#FAFAFA] rounded-full border-[#DEDCDC] border p-[16px] pt-[60px] pb-[60px]"
+          class="max-w-[275px] max-h-[275px] flex flex-wrap items-center justify-center bg-[#FAFAFA] rounded-full border-[#DEDCDC] border p-[16px]"
         >
-          <h3
-            class="w-full text-[48px] leading-[48px] font-bold text-[#FF623E] text-center align-middle"
+          <div>
+            <h3
+            class="w-full text-[48px] leading-[48px] font-bold text-[#FF623E] text-center align-middle mb-6"
           >
-            50+
+            10+
           </h3>
           <p
             class="w-full text-[20px] leading-[20px] font-[600] text-center text-[#0A0D12] align-middle"
           >
-            Projects Delivered
+            Industry Awards Won
           </p>
+          </div>
         </div>
         <div
-          class="max-w-[275px] max-h-[275px] flex flex-wrap items-center justify-center bg-[#FAFAFA] rounded-full border-[#DEDCDC] border p-[16px] pt-[60px] pb-[60px]"
+          class="max-w-[275px] max-h-[275px] flex flex-wrap items-center justify-center bg-[#FAFAFA] rounded-full border-[#DEDCDC] border p-[16px]"
         >
-          <h3
-            class="w-full text-[48px] leading-[48px] font-bold text-[#FF623E] text-center align-middle"
+          <div>
+            <h3
+            class="w-full text-[48px] leading-[48px] font-bold text-[#FF623E] text-center align-middle mb-6"
           >
-            50+
+            100%
           </h3>
           <p
             class="w-full text-[20px] leading-[20px] font-[600] text-center text-[#0A0D12] align-middle"
           >
-            Projects Delivered
+            Clients Satisfaction Rate
           </p>
+          </div>
+        </div>
+
+        
+      </div>
+    </section>
+
+
+    <!-- Our Process -->
+    <section class="flex flex-col justify-center items-center w-auto h-[1099px] gap-[64px]">
+
+      <div class="">
+        <h2 class="text-[40px] font-bold leading-[56px] text-center">Our Process</h2>
+        <p class="text-[18px] font-[500] leading-[32px] text-[#717680] text-center">Clear steps. Smart execution. Results you can count on.</p>
+      </div>
+
+      
+      
+      <div class="max-w-[1160px] h-[776px] relative flex flex-wrap gap-[16px] justify-center items-center">
+        
+        <div class="absolute w-[690px] h-[1px] bg-[#DFDFDF] rotate-90 mt-auto mb-auto">
+        </div>
+        
+        
+        <div class="relative w-[1160px] h-[116px] ml-auto mr-auto">
+          <div class="absolute left-[50%] top-1/2 -translate-x-1/2 -translate-y-1/2 w-10 h-10 bg-[#FF623E] rounded-[100px] text-center font-[16px] leading-[40px]">1
+          </div>
+          <div class="w-[532px] h-[116px] flex items-center bg-[#FAFAFA] border border-[#DEDCDC] p-[24px] rounded-[16px] justify-between">
+            <div class=" ">
+              <h3 class="text-[20px] leading-8 font-bold w-">Discovery & Consultation</h3>
+              <p class="text-[16] leading-7 font-[500]">Understand Your Needs & Goals</p>
+            </div>
+            <div class="basis-[24px] mb-[45px]">
+              <img src="/src/assets/inside-big-container/Our Process/chevron-up.png" alt="">
+            </div>
+          </div>
+        </div>
+
+        <div class="relative w-[1160px] h-[116px] ml-auto mr-auto">
+          <div class="absolute left-[50%] top-1/2 -translate-x-1/2 -translate-y-1/2 w-10 h-10 bg-[#FF623E] rounded-[100px] text-center font-[16px] leading-[40px]">2
+          </div>
+          <div class="ml-auto w-[532px] h-[116px] flex items-center bg-[#FAFAFA] border border-[#DEDCDC] p-[24px] rounded-[16px] justify-between">
+            <div class=" ">
+              <h3 class="text-[20px] leading-8 font-bold w-">Planning & Strategy</h3>
+              <p class="text-[16] leading-7 font-[500]">Build a Clear, Scalable Roadmap</p>
+            </div>
+            <div class="basis-[24px] mb-[45px]">
+              <img src="/src/assets/inside-big-container/Our Process/chevron-up.png" alt="">
+            </div>
+          </div>
+        </div>
+
+        <div class="relative w-[1160px] h-[116px] ml-auto mr-auto">
+          <div class="absolute left-[50%] top-1/2 -translate-x-1/2 -translate-y-1/2 w-10 h-10 bg-[#FF623E] rounded-[100px] text-center font-[16px] leading-[40px]">3
+          </div>
+          <div class="w-[532px] h-[116px] flex items-center bg-[#FAFAFA] border border-[#DEDCDC] p-[24px] rounded-[16px] justify-between">
+            <div class=" ">
+              <h3 class="text-[20px] leading-8 font-bold w-">Design & Prototyping</h3>
+              <p class="text-[16] leading-7 font-[500]">Craft UX That Converts</p>
+            </div>
+            <div class="basis-[24px] mb-[45px]">
+              <img src="/src/assets/inside-big-container/Our Process/chevron-up.png" alt="">
+            </div>
+          </div>
+        </div>
+
+        <div class="relative w-[1160px] h-[116px] ml-auto mr-auto">
+          <div class="absolute left-[50%] top-1/2 -translate-x-1/2 -translate-y-1/2 w-10 h-10 bg-[#FF623E] rounded-[100px] text-center font-[16px] leading-[40px]">4
+          </div>
+          <div class="ml-auto w-[532px] h-[116px] flex items-center bg-[#FAFAFA] border border-[#DEDCDC] p-[24px] rounded-[16px] justify-between">
+            <div class=" ">
+              <h3 class="text-[20px] leading-8 font-bold w-">Development & Implementation</h3>
+              <p class="text-[16] leading-7 font-[500]">Deliver With Speed & Precision</p>
+            </div>
+            <div class="basis-[24px] mb-[45px]">
+              <img src="/src/assets/inside-big-container/Our Process/chevron-up.png" alt="">
+            </div>
+          </div>
+        </div>
+
+        <div class="relative w-[1160px] h-[116px] ml-auto mr-auto">
+          <div class="absolute left-[50%] top-1/2 -translate-x-1/2 -translate-y-1/2 w-10 h-10 bg-[#FF623E] rounded-[100px] text-center font-[16px] leading-[40px]">5
+          </div>
+          <div class="w-[532px] h-[116px] flex items-center bg-[#FAFAFA] border border-[#DEDCDC] p-[24px] rounded-[16px] justify-between">
+            <div class=" ">
+              <h3 class="text-[20px] leading-8 font-bold w-">Testing & Optimization</h3>
+              <p class="text-[16] leading-7 font-[500]">Ensure Quality at Every Step</p>
+            </div>
+            <div class="basis-[24px] mb-[45px]">
+              <img src="/src/assets/inside-big-container/Our Process/chevron-up.png" alt="">
+            </div>
+          </div>
+        </div>
+
+        <div class="relative w-[1160px] h-[116px] ml-auto mr-auto">
+          <div class="absolute left-[50%] top-1/2 -translate-x-1/2 -translate-y-1/2 w-10 h-10 bg-[#FF623E] rounded-[100px] text-center font-[16px] leading-[40px]">6
+          </div>
+          <div class="ml-auto w-[532px] h-[116px] flex items-center bg-[#FAFAFA] border border-[#DEDCDC] p-[24px] rounded-[16px] justify-between">
+            <div class=" ">
+              <h3 class="text-[20px] leading-8 font-bold w-">Launch & Growth</h3>
+              <p class="text-[16] leading-7 font-[500]">Scale, Measure & Improve Continuously</p>
+            </div>
+            <div class="basis-[24px] mb-[45px]">
+              <img src="/src/assets/inside-big-container/Our Process/chevron-up.png" alt="">
+            </div>
+          </div>
+        </div>
+
+      </div>
+
+    </section>
+
+
+
+    <!-- Smart IT Solution -->
+    <section class="w-auto min-h-[949px] flex flex-col justify-center items-center gap-[64px]">
+      <div class="">
+        <h2 class="text-[40px] font-bold text-center">Smart IT Solutions That Grow With You</h2>
+        <p class="text-[18px] font-[500] text-center text-[#717680]">Tailored tech to boost efficiency, security, and results.</p>
+      </div>
+
+      <div class="w-auto h-[626px] grid grid-cols-3 gap-5">
+        
+        <div class="w-[372px] h-[182px] bg-[#FAFAFA] rounded-2xl border border-[#DEDCDC] ">
+          <img class="mt-[-30px]" src="/src/assets/inside-big-container/Smart-It/Icon.png" alt="title-icon">
+          <div class="flex flex-col m-[15px]">
+            <h3 class="mb-3 text-[20px] font-[#0A0D12] font-bold">Web Development</h3>
+            <p>Build fast, scalable, and SEO-friendly websites.</p>
+          </div>
+        </div>
+
+        <div class="w-[372px] h-[182px] bg-[#FAFAFA] rounded-2xl border border-[#DEDCDC] ">
+          <img class="mt-[-30px]" src="/src/assets/inside-big-container/Smart-It/Icon (1).png" alt="title-icon">
+          <div class="flex flex-col m-[15px]">
+            <h3 class="mb-3 text-[20px] font-[#0A0D12] font-bold">Scale, Measure & Improve Continuously</h3>
+            <p>Native & cross-platform apps tailored to user needs.</p>
+          </div>
+        </div>
+
+        <div class="w-[372px] h-[182px] bg-[#FAFAFA] rounded-2xl border border-[#DEDCDC] ">
+          <img class="mt-[-30px]" src="/src/assets/inside-big-container/Smart-It/Icon (2).png" alt="title-icon">
+          <div class="flex flex-col m-[15px]">
+            <h3 class="mb-3 text-[20px] font-[#0A0D12] font-bold">UI/UX Design</h3>
+            <p>Delight users with intuitive and beautiful interfaces</p>
+          </div>
+        </div>
+
+        <div class="w-[372px] h-[182px] bg-[#FAFAFA] rounded-2xl border border-[#DEDCDC] ">
+          <img class="mt-[-30px]" src="/src/assets/inside-big-container/Smart-It/Icon (3).png" alt="title-icon">
+          <div class="flex flex-col m-[15px]">
+            <h3 class="mb-3 text-[20px] font-[#0A0D12] font-bold">Cloud Solutions</h3>
+            <p>Secure and flexible cloud infrastructure for your growth.</p>
+          </div>
+        </div>
+
+        <div class="w-[372px] h-[182px] bg-[#FAFAFA] rounded-2xl border border-[#DEDCDC] ">
+          <img class="mt-[-30px]" src="/src/assets/inside-big-container/Smart-It/Icon (4).png" alt="title-icon">
+          <div class="flex flex-col m-[15px]">
+            <h3 class="mb-3 text-[20px] font-[#0A0D12] font-bold">Software Development</h3>
+            <p>Custom solutions built around your business logic.</p>
+          </div>
+        </div>
+        
+        <div class="w-[372px] h-[182px] bg-[#FAFAFA] rounded-2xl border border-[#DEDCDC] ">
+          <img class="mt-[-30px]" src="/src/assets/inside-big-container/Smart-It/Icon (5).png" alt="title-icon">
+          <div class="flex flex-col m-[15px]">
+            <h3 class="mb-3 text-[20px] font-[#0A0D12] font-bold">IT Infrastructure</h3>
+            <p>Scale your backend with reliable tech foundations.</p>
+          </div>
+        </div>
+
+        <div class="w-[372px] h-[182px] bg-[#FAFAFA] rounded-2xl border border-[#DEDCDC] ">
+          <img class="mt-[-30px]" src="/src/assets/inside-big-container/Smart-It/Icon (6).png" alt="title-icon">
+          <div class="flex flex-col m-[15px]">
+            <h3 class="mb-3 text-[20px] font-[#0A0D12] font-bold">Cybersecurity Services</h3>
+            <p>Stay protected with enterprise-grade security.</p>
+          </div>
+        </div>
+
+        <div class="w-[372px] h-[182px] bg-[#FAFAFA] rounded-2xl border border-[#DEDCDC] ">
+          <img class="mt-[-30px]" src="/src/assets/inside-big-container/Smart-It/Icon (7).png" alt="title-icon">
+          <div class="flex flex-col m-[15px]">
+            <h3 class="mb-3 text-[20px] font-[#0A0D12] font-bold">QA Solutions</h3>
+            <p>Ensure performance with rigorous testing frameworks.</p>
+          </div>
+        </div>
+
+        <div class="w-[372px] h-[182px] bg-[#FAFAFA] rounded-2xl border border-[#DEDCDC] ">
+          <img class="mt-[-30px]" src="/src/assets/inside-big-container/Smart-It/Icon (8).png" alt="title-icon">
+          <div class="flex flex-col m-[15px]">
+            <h3 class="mb-3 text-[20px] font-[#0A0D12] font-bold">IT Consulting & Support</h3>
+            <p>Make smarter tech decisions with expert guidance.</p>
+          </div>
+        </div>
+
+      </div>
+
+    </section>
+
+
+    <!-- Built for Your Industry -->
+    <section class="max-w-[1160px] justify-center flex flex-col gap-16 py-20 mr-auto ml-auto">
+      <div class="">
+        <h2 class="text-[40px] font-bold leading-14">Built for Your Industry</h2>
+        <p class="text-[18px] font-[500] leading-8 text-[#717680]">We've helped companies across industries launch smarter, faster, and more securely.</p>
+      </div>
+
+      <div class="flex gap-16">
+            <div class="flex flex-col gap-6 basis-[256px]">
+              <div class="flex gap-2">
+                <div class="basis-1 h-full bg-[#ff623e] rounded-[100px]"></div>
+                <h3 class="leading-[34px] text-xl font-bold">Fintech</h3>
+              </div>
+              <div class="flex gap-2">
+                <div class="basis-1 h-full bg-[#aaa] rounded-[100px]"></div>
+                <h3 class="leading-[34px] text-xl font-bold">E-Commerce</h3>
+              </div>
+              <div class="flex gap-2">
+                <div class="basis-1 h-full bg-[#aaa] rounded-[100px]"></div>
+                <h3 class="leading-[34px] text-xl font-bold">Healtcare</h3>
+              </div>
+            </div>
+            <div class="flex flex-col gap-5 grow">
+              <p class="leading-8 text-lg font-medium">
+                We build secure, scalable, and compliant fintech solutions — from
+                digital wallets to core banking systems — tailored to modern
+                financial needs.
+              </p>
+              <img class="rounded-3xl" src="/src/assets/inside-big-container/built for your industry/Industry Image.png" />
+            </div>
+          </div>
+    </section>
+
+
+<!-- From vision to launch -->
+    <section class="flex flex-col justify-center px-[140px] py-[80px] gap-[60px]">
+
+      <div class="text-center">
+        <h2 class="text-[40px] font-bold leading-14">From Vision to Launch! Projects We’re Proud Of</h2>
+        <p class="text-[18px] font-[500] leading-8 text-[#717680]">Take a closer look at our recent work powering startups, enterprises, and everything in between.</p>
+      </div>
+
+      <div class="grid grid-cols-3 max-w-[1160px] ml-auto mr-auto gap-5">
+
+        <div class="w-[373px] h-[449px] bg-white flex flex-col justify-between">
+          <img class="basis-[373px] rounded-[16px]" src="/src/assets/inside-big-container/from vision/image 214.png" alt="">
+          <div class="">
+            <h3 class="text-[16px] font-[500] text-[#FF623E] leading-[30px]">Landing Page</h3>
+            <p class="text-[20px] font-bold text-[#0A0D12] leading-[34px]">Portofolio 1</p>
+          </div>
+        </div>
+        <div class="w-[373px] h-[449px] bg-white flex flex-col justify-between">
+          <img class="basis-[373px] rounded-[16px]" src="/src/assets/inside-big-container/from vision/image 214 (1).png" alt="">
+          <div class="">
+            <h3 class="text-[16px] font-[500] text-[#FF623E] leading-[30px]">Landing Page</h3>
+            <p class="text-[20px] font-bold text-[#0A0D12] leading-[34px]">Portofolio 2</p>
+          </div>
+        </div>
+        <div class="w-[373px] h-[449px] bg-white flex flex-col justify-between">
+          <img class="basis-[373px] rounded-[16px]" src="/src/assets/inside-big-container/from vision/image 214 (2).png" alt="">
+          <div class="">
+            <h3 class="text-[16px] font-[500] text-[#FF623E] leading-[30px]">Landing Page</h3>
+            <p class="text-[20px] font-bold text-[#0A0D12] leading-[34px]">Portofolio 3</p>
+          </div>
         </div>
       </div>
 
-      <!-- <div class="w-full h-[2000px] bg-amber-300"> -->
-    </div>
+    </section>
+
+
+    <!-- What Partners say about us -->
+     <section class="w-[1160px] min-h-[723px] ml-auto mr-auto flex flex-col justify-center items-center gap-[80px]">
+
+      <div class="text-center">
+        <h2 class="text-[40px] font-bold leading-14">What Partners Say About Working With Us</h2>
+        <p class="text-[18px] font-[500] leading-8 text-[#717680]">Trusted voices. Real experiences. Proven results.</p>
+      </div>
+      <div class="w-[1438px] h-[389px] flex justify-center items-center overflow-hidden">
+
+        <img class="absolute z-40 w-[1440px]" src="/src/assets/inside-big-container/what partners say/Frame 1618873800.png" alt="">
+
+        <!-- buat grid di dalam div bawah ini -->
+        <div class="grid grid-cols-[594px_594px_594px] gap-5">
+
+          <div class="relative bg-[#FAFAFA] rounded-[16px] w-[594px] h-[292px] flex flex-col justify-center items-center gap-3">
+            <img class="w-[80px] h-[80px] absolute top-[-40px] left-[50px]" src="/src/assets/inside-big-container/what partners say/tdesign_quote-filled.png" alt="">
+            <img class="w-[136px] ml-auto mr-auto" src="/src/assets/inside-big-container/what partners say/Rating.png" alt="5 stars rating">
+            <div class="w-[546px]">
+              <h3 class="text-[18px] font-[600] text-[#0A0D12] leading-8 text-center">“Working with this team was a game-changer for our project. They understood our vision and turned it into reality efficiently and effectively.”</h3>
+            </div>
+            <div>
+              <h3 class="text-[18px] font-[600] text-[#0A0D12] leading-8 text-center">John Lee</h3>
+              <p class="text-[18px] font-[600] text-[#FF623E] leading-8 text-center">Creative Director at Innovate Corp</p>
+              <img class="absolute left-[50%] -translate-x-1/2 bottom-[-40px]" src="/src/assets/inside-big-container/what partners say/Ellipse 1 (1).png" alt="">
+            </div>
+          </div>
+          
+          <div class="relative bg-[#FAFAFA] rounded-[16px] w-[594px] h-[292px] flex flex-col justify-center items-center gap-3">
+            <img class="w-[80px] h-[80px] absolute top-[-40px] left-[50px]" src="/src/assets/inside-big-container/what partners say/tdesign_quote-filled.png" alt="">
+            <img class="w-[136px] ml-auto mr-auto" src="/src/assets/inside-big-container/what partners say/Rating.png" alt="5 stars rating">
+            <div class="w-[546px]">
+              <h3 class="text-[18px] font-[600] text-[#0A0D12] leading-8 text-center">“The team delivered exactly what we needed — on time and with outstanding quality. Their attention to detail and communication were top-notch.”</h3>
+            </div>
+            <div>
+              <h3 class="text-[18px] font-[600] text-[#0A0D12] leading-8 text-center">Sarah Tan</h3>
+              <p class="text-[18px] font-[600] text-[#FF623E] leading-8 text-center">Product Manager at Finovate</p>
+              <img class="absolute left-[50%] -translate-x-1/2 bottom-[-40px]" src="/src/assets/inside-big-container/what partners say/Ellipse 1.png" alt="">
+            </div>
+          </div>
+          
+          <div class="relative bg-[#FAFAFA] rounded-[16px] w-[594px] h-[292px] flex flex-col justify-center items-center gap-3">
+            <img class="w-[80px] h-[80px] absolute top-[-40px] left-[50px]" src="/src/assets/inside-big-container/what partners say/tdesign_quote-filled.png" alt="">
+            <img class="w-[136px] ml-auto mr-auto" src="/src/assets/inside-big-container/what partners say/Rating.png" alt="5 stars rating">
+            <div class="w-[546px]">
+              <h3 class="text-[18px] font-[600] text-[#0A0D12] leading-8 text-center">“The collaboration was seamless, and the results surpassed our expectations. Their expertise transformed our ideas into a successful product.”</h3>
+            </div>
+            <div>
+              <h3 class="text-[18px] font-[600] text-[#0A0D12] leading-8 text-center">Emily Chen</h3>
+              <p class="text-[18px] font-[600] text-[#FF623E] leading-8 text-center">Marketing Head at Tech Solutions</p>
+              <img class="absolute left-[50%] -translate-x-1/2 bottom-[-40px]" src="/src/assets/inside-big-container/what partners say/Ellipse 1 (2).png" alt="">
+            </div>
+          </div>
+          <!-- batas grid -->
+        </div>
+        <!-- batas kurungan grid & transparansi -->
+      </div>
+
+      <img src="/src/assets/inside-big-container/what partners say/Pagination.png" alt="">
+
+     </section>
+
+
+
+     <!-- Need help? -->
+     <section class="max-w-[1160px] justify-center flex flex-col gap-16 py-20 mr-auto ml-auto">
+      <div>
+        <h2 class="text-[40px] font-bold leading-[56px] text-center">Need Help? Start Here.</h2>
+        <p class="text-[18px] font-[500] leading-[32px] text-[#717680] text-center">Everything you need to know — all in one place.</p>
+      </div>
+
+
+
+     </section>
+
+
+
+
+    
+
+
+
+
+
+
+
+    <div class="w-full h-[2000px] bg-amber-300">
   </body>
 </html>
