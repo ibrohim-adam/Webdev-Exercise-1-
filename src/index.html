@@ -16,74 +16,101 @@
     class="font-[Quicksand] bg-white text-black dark:bg-black dark:text-white"
   >
     <header
-      class="z-50 fixed top-0 w-full h-[84px] flex justify-around items-center px-[140px] backdrop-blur-2xl"
+      class="z-50 fixed top-0 w-full h-[84px] backdrop-blur-2xl mobile:max-sm:h-[64px]"
     >
-      <button
-        id="theme-toggle"
-        class="mt-4 px-4 py-2 bg-gray-200 dark:bg-gray-700 text-black dark:text-white rounded"
+      <div
+        class="w-[1160px] flex justify-around items-center ml-auto mr-auto mobile:max-sm:px-0 mobile:max-sm:w-[393px] mobile:max-sm:h-[64px]"
       >
-        Toggle Dark Mode
-      </button>
-
-      <div class="w-[1300px] h-full flex justify-around items-center">
         <img
-          class="w-[158px] h-[36px] dark:hidden"
-          src="assets/header/Logo.png"
-          alt="Company Logo"
+          id="theme-toggle"
+          src="/src/assets/header/Theme Button.png"
+          class="w-[80px] m-[20px]"
+          alt=""
         />
 
-        <img
-          class="w-[158px] h-[36px] hidden dark:flex"
-          src="assets/header/Logo dark mode.png"
-          alt="Company Logo"
-        />
+        <div class="w-[1300px] h-full flex justify-around items-center">
+          <img
+            class="w-[158px] h-[36px] dark:hidden"
+            src="assets/header/Logo.png"
+            alt="Company Logo"
+          />
 
-        <nav>
-          <ul
-            class="w-[499px] h-[36px] flex justify-around align-middle leading-[36px]"
+          <img
+            class="w-[158px] h-[36px] hidden dark:flex"
+            src="assets/header/Logo dark mode.png"
+            alt="Company Logo"
+          />
+
+          <nav>
+            <ul
+              class="w-[499px] h-[36px] flex justify-around align-middle leading-[36px] mobile:max-sm:hidden"
+            >
+              <li><a href="#">About</a></li>
+              <li><a href="#">Service</a></li>
+              <li><a href="#">Projects</a></li>
+              <li><a href="#">Testimonials</a></li>
+              <li><a href="#">FAQ</a></li>
+            </ul>
+          </nav>
+          <button
+            class="w-[197px] h-[44px] bg-[#FF623E] rounded-full p-[4px] text-white inset-shadow-sm inset-shadow-white hover:cursor-pointer hover:bg-amber-500 mobile:max-sm:hidden"
           >
-            <li><a href="#">About</a></li>
-            <li><a href="#">Service</a></li>
-            <li><a href="#">Projects</a></li>
-            <li><a href="#">Testimonials</a></li>
-            <li><a href="#">FAQ</a></li>
-          </ul>
-        </nav>
-        <button
-          class="w-[197px] h-[44px] bg-[#FF623E] rounded-full p-[4px] text-white inset-shadow-sm inset-shadow-white hover:cursor-pointer hover:bg-amber-500"
-        >
-          Let's Talk
-        </button>
+            Let's Talk
+          </button>
+
+          <img
+            class="w-[24px] hidden mobile:max-sm:flex"
+            src="/src/assets/header/menu light.png"
+            alt=""
+          />
+        </div>
       </div>
     </header>
 
     <!-- Introduction Section -->
     <section>
-      <img
-        class="w-[747px] h-[747px] ml-auto dark:hidden"
-        src="assets/next-to-header/Image Hero.png"
-        alt="App-Picture"
-      />
+      <div class="flex">
+        <img
+          class="z-10 mt-[400px] w-full absolute left-1/2 -translate-x-1/2 hidden dark:hidden mobile:max-sm:flex"
+          src="/src/assets/header/Testimonial Card.png"
+          alt=""
+        />
+        <img
+          class="ml-auto dark:hidden mobile:max-sm:mt-[400px] mobile:max-sm:"
+          src="assets/next-to-header/Image Hero.png"
+          alt="App-Picture"
+        />
 
-      <img
-        class="w-[747px] h-[747px] ml-auto hidden dark:flex"
-        src="assets/next-to-header/dark version.png"
-        alt="App-Picture"
-      />
+        <img
+          class="ml-auto hidden dark:flex mobile:max-sm:mt-[400px]"
+          src="assets/next-to-header/dark version.png"
+          alt="App-Picture"
+        />
+      </div>
 
-      <div class="absolute top-[230px] left-[140px] w-[653px] h-[300px]">
-        <div class="w-[653px] h-[212px]">
-          <h1 class="leading-[56px] w-[653px] h-[136px] text-[56px] font-bold">
-            Your Tech Partner for<br /><span class="text-[#f66c37]"
-              >Smarter Growth</span
+      <div
+        class="absolute top-[230px] left-[140px] w-[653px] h-[300px] mobile:max-sm:left-1/2 mobile:max-sm:-translate-x-1/2 mobile:max-sm:w-[361px] mobile:max-sm:top-[130px]"
+      >
+        <div
+          class="w-[653px] h-[300px] gap-[40px] mobile:max-sm:w-[361px] mobile:max-sm:h-[240px] flex flex-col justify-between"
+        >
+          <div class="">
+            <h1
+              class="leading-[68px] text-[56px] font-bold mobile:max-sm:text-[34px] mobile:max-sm:leading-[44px]"
             >
-          </h1>
-          <p class="w-[653px] h-[68px] leading-[20px] text-[20px] font-[600]">
-            We deliver tailored IT solutions to help you scale with speed and
-            confidence.
-          </p>
+              Your Tech Partner for<br /><span class="text-[#f66c37]"
+                >Smarter Growth</span
+              >
+            </h1>
+            <p
+              class="leading-[34px] text-[20px] font-[600] mobile:max-sm:text-[16px] mobile:max-sm:leading-[30px]"
+            >
+              We deliver tailored IT solutions to help you scale with speed and
+              confidence.
+            </p>
+          </div>
           <button
-            class="w-[200px] h-[48px] bg-[#FF623E] rounded-full p-[8px] gap-[4px] text-white inset-shadow-sm inset-shadow-white hover:cursor-pointer hover:bg-amber-500"
+            class="w-[200px] h-[48px] bg-[#FF623E] rounded-full p-[8px] gap-[4px] text-white inset-shadow-sm inset-shadow-white hover:cursor-pointer hover:bg-amber-500 mobile:max-sm:w-[361px]"
           >
             Let's Talk
           </button>
@@ -93,11 +120,13 @@
 
     <!-- Brands Logo -->
     <section class="w-full h-[236px] flex justify-center flex-wrap">
-      <h2 class="w-[1fr] text-[24px] leading-[24px] font-bold text-center">
+      <h2
+        class="w-[1fr] text-[24px] leading-[24px] font-bold text-center mobile:max-sm:text-[16px] mobile:max-sm:leading-[30px]"
+      >
         Trusted by Global Innovators & Leading Brands
       </h2>
       <img
-        class="w-fit max-h-fit dark:hidden"
+        class="w-fit max-h-fit dark:hidden mobile:max-sm:object-none"
         src="/src/assets/inside-big-container/Brands/Container.png"
         alt=""
       />
@@ -113,76 +142,76 @@
     <section
       class="w-full min-h-[598px] flex flex-col justify-center items-center gap-8"
     >
-      <div class="w-full text-center h-[99px] items-center">
-        <h2 class="text-[24px] leading-[40px] font-bold">
+      <div class="w-full text-center h-[99px] items-center mobile:max-sm:w-[361px] mobile:max-sm:h-[143px]">
+        <h2 class="text-[40px] leading-[56px] font-bold mobile:max-sm:text-[28px] mobile:max-sm:leading-[38px]">
           End-to-End IT Solutions That Drive Results
         </h2>
-        <p class="text-[#717680]">
+        <p class="text-[18px] leading-[32px] font-[500] text-[#717680] mobile:max-sm:text-[14px] mobile:max-sm:leading-[28px]">
           From strategy to execution, we deliver solutions that grow your
           business.
         </p>
       </div>
 
-      <div class="max-w-[1160px] h-[275px] grid grid-cols-4 gap-[20px]">
+      <div class="max-w-[1160px] h-[275px] grid grid-cols-4 gap-[20px] mobile:max-sm:grid-cols-2 mobile:max-sm:h-[361px]">
         <div
-          class="max-w-[275px] max-h-[275px] flex flex-wrap items-center justify-center bg-[#FAFAFA] rounded-full border-[#DEDCDC] border p-[16px] dark:bg-[#0A0D12] dark:border-[#181D27]"
+          class="max-w-[275px] max-h-[275px] flex flex-wrap items-center justify-center bg-[#FAFAFA] rounded-full border-[#DEDCDC] border p-[16px] dark:bg-[#0A0D12] dark:border-[#181D27] mobile:max-sm:w-[172px] mobile:max-sm:h-[172px] mobile:max-sm:ml-auto mobile:max-sm:mr-auto"
         >
           <div>
             <h3
-              class="w-full text-[48px] leading-[48px] font-bold text-[#FF623E] text-center align-middle mb-6"
+              class="w-full text-[48px] leading-[48px] font-bold text-[#FF623E] text-center align-middle mb-6 mobile:max-sm:text-[38px] mobile:max-sm:leading-[44px]"
             >
               50+
             </h3>
             <p
-              class="w-full text-[20px] leading-[20px] font-[600] text-center text-[#0A0D12] align-middle dark:text-white"
+              class="w-full text-[20px] leading-[20px] font-[600] text-center text-[#0A0D12] align-middle dark:text-white mobile:max-sm:text-[14px] mobile:max-sm:leading-[28px]"
             >
               Projects Delivered
             </p>
           </div>
         </div>
         <div
-          class="max-w-[275px] max-h-[275px] flex flex-wrap items-center justify-center bg-[#FAFAFA] rounded-full border-[#DEDCDC] border p-[16px] dark:bg-[#0A0D12] dark:border-[#181D27]"
+          class="max-w-[275px] max-h-[275px] flex flex-wrap items-center justify-center bg-[#FAFAFA] rounded-full border-[#DEDCDC] border p-[16px] dark:bg-[#0A0D12] dark:border-[#181D27] mobile:max-sm:w-[172px] mobile:max-sm:h-[172px] mobile:max-sm:ml-auto mobile:max-sm:mr-auto"
         >
           <div>
             <h3
-              class="w-full text-[48px] leading-[48px] font-bold text-[#FF623E] text-center align-middle mb-6"
+              class="w-full text-[48px] leading-[48px] font-bold text-[#FF623E] text-center align-middle mb-6 mobile:max-sm:text-[38px] mobile:max-sm:leading-[44px]"
             >
               5+
             </h3>
             <p
-              class="w-full text-[20px] leading-[20px] font-[600] text-center text-[#0A0D12] align-middle dark:text-white"
+              class="w-full text-[20px] leading-[20px] font-[600] text-center text-[#0A0D12] align-middle dark:text-white mobile:max-sm:text-[14px] mobile:max-sm:leading-[28px]"
             >
               Years of Experience
             </p>
           </div>
         </div>
         <div
-          class="max-w-[275px] max-h-[275px] flex flex-wrap items-center justify-center bg-[#FAFAFA] rounded-full border-[#DEDCDC] border p-[16px] dark:bg-[#0A0D12] dark:border-[#181D27]"
+          class="max-w-[275px] max-h-[275px] flex flex-wrap items-center justify-center bg-[#FAFAFA] rounded-full border-[#DEDCDC] border p-[16px] dark:bg-[#0A0D12] dark:border-[#181D27] mobile:max-sm:w-[172px] mobile:max-sm:h-[172px] mobile:max-sm:ml-auto mobile:max-sm:mr-auto"
         >
           <div>
             <h3
-              class="w-full text-[48px] leading-[48px] font-bold text-[#FF623E] text-center align-middle mb-6"
+              class="w-full text-[48px] leading-[48px] font-bold text-[#FF623E] text-center align-middle mb-6 mobile:max-sm:text-[38px] mobile:max-sm:leading-[44px]"
             >
               10+
             </h3>
             <p
-              class="w-full text-[20px] leading-[20px] font-[600] text-center text-[#0A0D12] align-middle dark:text-white"
+              class="w-full text-[20px] leading-[20px] font-[600] text-center text-[#0A0D12] align-middle dark:text-white mobile:max-sm:text-[14px] mobile:max-sm:leading-[28px]"
             >
               Industry Awards Won
             </p>
           </div>
         </div>
         <div
-          class="max-w-[275px] max-h-[275px] flex flex-wrap items-center justify-center bg-[#FAFAFA] rounded-full border-[#DEDCDC] border p-[16px] dark:bg-[#0A0D12] dark:border-[#181D27]"
+          class="max-w-[275px] max-h-[275px] flex flex-wrap items-center justify-center bg-[#FAFAFA] rounded-full border-[#DEDCDC] border p-[16px] dark:bg-[#0A0D12] dark:border-[#181D27] mobile:max-sm:w-[172px] mobile:max-sm:h-[172px] mobile:max-sm:ml-auto mobile:max-sm:mr-auto"
         >
           <div>
             <h3
-              class="w-full text-[48px] leading-[48px] font-bold text-[#FF623E] text-center align-middle mb-6"
+              class="w-full text-[48px] leading-[48px] font-bold text-[#FF623E] text-center align-middle mb-6 mobile:max-sm:text-[38px] mobile:max-sm:leading-[44px]"
             >
               100%
             </h3>
             <p
-              class="w-full text-[20px] leading-[20px] font-[600] text-center text-[#0A0D12] align-middle dark:text-white"
+              class="w-full text-[20px] leading-[20px] font-[600] text-center text-[#0A0D12] align-middle dark:text-white mobile:max-sm:text-[14px] mobile:max-sm:leading-[28px]"
             >
               Clients Satisfaction Rate
             </p>
@@ -196,31 +225,31 @@
       class="flex flex-col justify-center items-center w-auto h-[1099px] gap-[64px]"
     >
       <div class="">
-        <h2 class="text-[40px] font-bold leading-[56px] text-center">
+        <h2 class="text-[40px] font-bold leading-[56px] text-center mobile:max-sm:text-[28px] mobile:max-sm:leading-[38px]">
           Our Process
         </h2>
         <p
-          class="text-[18px] font-[500] leading-[32px] text-[#717680] text-center"
+          class="text-[18px] font-[500] leading-[32px] text-[#717680] text-center mobile:max-sm:text-[14px] mobile:max-sm:leading-[28px]"
         >
           Clear steps. Smart execution. Results you can count on.
         </p>
       </div>
 
       <div
-        class="max-w-[1160px] h-[776px] relative flex flex-wrap gap-[16px] justify-center items-center"
+        class="max-w-[1160px] h-[776px] relative flex flex-wrap gap-[16px] justify-center items-center mobile:max-sm:ml-[-400px]"
       >
         <div
-          class="absolute w-[690px] h-[1px] bg-[#DFDFDF] rotate-90 mt-auto mb-auto"
+          class="absolute w-[690px] h-[1px] bg-[#DFDFDF] rotate-90 mt-auto mb-auto "
         ></div>
 
-        <div class="relative w-[1160px] h-[116px] ml-auto mr-auto">
+        <div class="relative w-[1160px] h-[116px] ml-auto mr-auto ">
           <div
             class="absolute left-[50%] top-1/2 -translate-x-1/2 -translate-y-1/2 w-10 h-10 bg-[#FF623E] rounded-[100px] text-center font-[16px] leading-[40px]"
           >
             1
           </div>
           <div
-            class="w-[532px] h-[116px] flex items-center bg-[#FAFAFA] border border-[#DEDCDC] p-[24px] rounded-[16px] justify-between dark:bg-[#0A0D12] dark:border-[#181D27]"
+            class="mobile:max-sm:ml-auto w-[532px] h-[116px] flex items-center bg-[#FAFAFA] border border-[#DEDCDC] p-[24px] rounded-[16px] justify-between dark:bg-[#0A0D12] dark:border-[#181D27] mobile:max-sm:w-[309px] mobile:max-sm:mr-[220px]"
           >
             <div class=" ">
               <h3 class="text-[20px] leading-8 font-bold w-">
@@ -272,7 +301,7 @@
             3
           </div>
           <div
-            class="w-[532px] h-[116px] flex items-center bg-[#FAFAFA] border border-[#DEDCDC] p-[24px] rounded-[16px] justify-between dark:bg-[#0A0D12] dark:border-[#181D27]"
+            class="mobile:max-sm:ml-auto w-[532px] h-[116px] flex items-center bg-[#FAFAFA] border border-[#DEDCDC] p-[24px] rounded-[16px] justify-between dark:bg-[#0A0D12] dark:border-[#181D27]"
           >
             <div class=" ">
               <h3 class="text-[20px] leading-8 font-bold w-">
@@ -324,7 +353,7 @@
             5
           </div>
           <div
-            class="w-[532px] h-[116px] flex items-center bg-[#FAFAFA] border border-[#DEDCDC] p-[24px] rounded-[16px] justify-between dark:bg-[#0A0D12] dark:border-[#181D27]"
+            class="mobile:max-sm:ml-auto w-[532px] h-[116px] flex items-center bg-[#FAFAFA] border border-[#DEDCDC] p-[24px] rounded-[16px] justify-between dark:bg-[#0A0D12] dark:border-[#181D27]"
           >
             <div class=" ">
               <h3 class="text-[20px] leading-8 font-bold w-">

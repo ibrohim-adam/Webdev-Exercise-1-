@@ -1,3 +1,11 @@
 @import 'tailwindcss';
 
 @custom-variant dark (&:where(.dark, .dark *));
+
+@theme {
+  /* ini untuk menerapkan break points dari 1px ke sm untuk mobile */
+  --breakpoint-mobile: 1px
+}
+@theme {
+  
+}
