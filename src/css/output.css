@@ -1315,6 +1315,27 @@
       }
     }
   }
+  .mobile\:max-sm\:mr-\[230px\] {
+    @media (width >= 1px) {
+      @media (width < 40rem) {
+        margin-right: 230px;
+      }
+    }
+  }
+  .mobile\:max-sm\:mr-\[235px\] {
+    @media (width >= 1px) {
+      @media (width < 40rem) {
+        margin-right: 235px;
+      }
+    }
+  }
+  .mobile\:max-sm\:mr-\[240px\] {
+    @media (width >= 1px) {
+      @media (width < 40rem) {
+        margin-right: 240px;
+      }
+    }
+  }
   .mobile\:max-sm\:mr-\[600px\] {
     @media (width >= 1px) {
       @media (width < 40rem) {
@@ -1340,6 +1361,20 @@
     @media (width >= 1px) {
       @media (width < 40rem) {
         margin-left: -300px;
+      }
+    }
+  }
+  .mobile\:max-sm\:ml-\[-320px\] {
+    @media (width >= 1px) {
+      @media (width < 40rem) {
+        margin-left: -320px;
+      }
+    }
+  }
+  .mobile\:max-sm\:ml-\[-330px\] {
+    @media (width >= 1px) {
+      @media (width < 40rem) {
+        margin-left: -330px;
       }
     }
   }
